@@ -30,7 +30,7 @@
 
 ## 📊 GitHub Stats  
 ![Ahmed's GitHub stats](https://github-readme-stats.vercel.app/api?username=AhmedMAbdalgalil&show_icons=true&theme=tokyonight)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedMAbdalgalil&layout=compact&theme=tokyonight)  
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=AhmedMAbdalgalil&layout=compact&theme=tokyonight&langs_count=10&hide=python,php,c,cpp,java,typescript,go,ruby,perl)
 ![GitHub Streak](https://streak-stats.demolab.com?user=AhmedMAbdalgalil&theme=tokyonight)  
 
 ---
